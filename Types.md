@@ -31,7 +31,7 @@ logger.debug('Hello World!');
 
 #### Error logger
 The most advanced of all standard data loggers. 
-It is use a console and the file system to notify you of the status your information system.
+It uses console and the file system to notify you of your information system status.
 
 _Be careful when dealing with this type, since it requires to pass the file name on initialization._
 
