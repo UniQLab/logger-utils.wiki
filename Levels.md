@@ -10,8 +10,8 @@ It will show _**all**_ messages (with any priority)
 
 ##### Development ('dev')
 
-It will show message with priority _**WARNING or higher**_
+It will show messages with priority _**WARNING or higher**_
 
 ##### Production ('prod')
 
-It will shows only _**errors**_
+It will show just _**errors**_
