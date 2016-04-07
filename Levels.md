@@ -4,14 +4,14 @@ When you are at home you can wear any clothes you want (choose whether you pants
 
 Basically logger has almost the _same_ structure. It allows you to use _one of the three_ level-variable:
 
-#### Test ('test')
+##### Test ('test')
 
 It will shows _**all**_ messages (with any priority)
 
-#### Development ('dev')
+##### Development ('dev')
 
 It will shows message with priority _**WARNING or higher only**_
 
-#### Production ('prod')
+##### Production ('prod')
 
 It will shows only _**errors**_
