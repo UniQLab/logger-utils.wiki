@@ -2,30 +2,28 @@ We have some built-in public :factory: methods to use logger, or create you own.
 
 #### createCustom(options, specific)
 
-options
+**options _(Required)_**
 
-specific
+**specific _(Required)_**
 
-#### createDefault(env, options)
+#### createDefault(env[, options])
 
-env
-
-options
-
-#### createRequest(env, dirName, options)
-
-env
-
-dirName
+**env _(Required)_**
 
 options
 
-#### createError(env, dirName, options)
+#### createRequest(env, dirName[, options])
 
-env
+**env _(Required)_**
 
-dirName
+**dirName _(Required)_**
 
 options
 
+#### createError(env, dirName[, options])
 
+**env _(Required)_**
+
+**dirName _(Required)_**
+
+options
