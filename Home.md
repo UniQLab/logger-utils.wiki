@@ -8,4 +8,14 @@ It designed to improve search-handling errors process.
 * Dynamic creation of directories
 * Easy to use
 
+## Simple example
+```javascript
+'use strict';
+
+const LoggerFactory = require('logger-utils');
+
+const logger = LoggerFactory.createError('test', { pathToLogsFolder: __dirname, logIntoFile: true, logIntoConsole: true });
+logger.info('hello world!');
+```
+
 _Bring it, log beautiful._
