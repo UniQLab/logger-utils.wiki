@@ -2,8 +2,8 @@
 
 #### ColorPickerService 
 
-You will allow to configurate your own color pallete to logger.
+You will be allowed to configure your own logger color palette.
 
 #### FontsService 
 
-You will allow to configurate font style.
+You will be allowed to configure font style.
