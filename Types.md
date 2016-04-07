@@ -3,7 +3,7 @@ _**There are three basic types in Logger.**_
 
 #### Default logger
 This is the simplest of all kinds of data loggers.
-By default it is uses console to report about all events which is occur in the application. 
+By default it uses console to report about all events occurring in the application. 
 
 **Example**
 
@@ -16,9 +16,9 @@ logger.info('Hello World!');
 
 
 #### Request logger
-Request logger relates to loggers for files. It intercepts any message and records into a file specially created for this purpose. Doesn't use the console transport.
+Request logger relates to loggers for files. It intercepts any messages and records into a file specially created for this purpose on the fly. Doesn't use the console transport.
 
-_Be careful when dealing with this type, since it requires to pass the file name on initialization._
+_Be careful when dealing with this type, since it requires passing the file name on initialization._
 
 **Example**
 
