@@ -1,1 +1,1 @@
--
+To configure the logger used substance, named _'Options'_.
