@@ -1,6 +1,6 @@
 
 This utility allows you to keep track of your executable code.
-It is designed to improve search-handling errors process. 
+It is designed to improve errors search-handling process. 
 
 **_Here are just some of the advantages:_**
 * Several logging levels that meet all your needs
@@ -8,7 +8,7 @@ It is designed to improve search-handling errors process.
 * Dynamic creation of directories
 * Easy to use
 
-### Simple example
+### To start
 ```javascript
 'use strict';
 
