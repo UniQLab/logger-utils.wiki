@@ -14,8 +14,8 @@ It is designed to improve search-handling errors process.
 
 const LoggerFactory = require('logger-utils');
 
-const logger = LoggerFactory.createError('test', { pathToLogsFolder: __dirname, logIntoFile: true, logIntoConsole: true });
-logger.info('hello world!');
+const logger = LoggerFactory.createDefault('test');
+logger.info('Hello World!');
 ```
 
 _Bring it, log beautiful._
