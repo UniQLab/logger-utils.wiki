@@ -2,3 +2,5 @@ The definition of word 'levels' is difficult to give, it is easier to show you a
 
 
 When you are being at home you can wear any clothes you want (choose whether you pants and jacket :shirt: - looks great), but it is unlikely you will go to the street or to work in shorts (use :necktie:).
+
+Basically logger has almost the same structure.
