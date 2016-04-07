@@ -16,7 +16,7 @@ logger.info('Hello World!');
 
 
 #### Request logger
-Logger relates to loggers for files. It intercepts any message and records in a specially created for this file. Do not use the console.
+Request logger relates to loggers for files. It intercepts any message and records into a file specially created for this purpose. Doesn't use the console transport.
 
 _Be careful when dealing with this type, since it requires to pass the file name on initialization._
 
@@ -48,4 +48,3 @@ Imagine that the logger setup might be more accurate. Still dreaming about it? S
 
 #### Custom logger
 It allows you to do anything you want! Carefully, it using the [options](https://github.com/sasd97/logger-utils/wiki/Options)
-
