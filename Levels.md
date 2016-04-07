@@ -4,10 +4,10 @@ When you are being at home you can wear any clothes you want (choose whether you
 
 Basically logger has almost the _same_ structure. It allows you to use _one of the three_ level-variable:
 
-### 'test' (TEST)
+#### 'test' (TEST)
 
 
 
-### 'dev' (DEVELOPMENT)
+#### 'dev' (DEVELOPMENT)
 
-### 'prod' (PRODUCTION)
+#### 'prod' (PRODUCTION)
