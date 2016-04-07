@@ -1,6 +1,5 @@
-_**There are three basic types in Logger.**_
-
 ## Base 
+_**There are three basic types in Logger.**_
 
 #### Default logger
 This is the simplest from all kinds of data loggers.
@@ -45,3 +44,4 @@ logger.info('Hello World!');
 ```
 
 ## Advanced
+Imagine that the logger setup might be more accurate.
