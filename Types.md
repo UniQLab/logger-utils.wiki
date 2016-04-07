@@ -24,8 +24,9 @@ _Be careful when dealing with this type, since it requires to pass the file name
 **Example**
 
 ```javascript
-const logger = LoggerFactory.createRequest('test');
-logger.info('hello world!');
+const logger = LoggerFactory.createRequests('test', __dirname);
+logger.debug('Hello World!'); 
+// file write 'Hello World!'
 ```
 
 
