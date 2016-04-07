@@ -10,7 +10,7 @@ _**fileNameExtension**_ - extension of files what you stored
 
 _**logIntoConsole**_ - this property asked you if you want to use console
 
-_**logIntoFile**_ - this property asked you if you want to use files (if this param is enabled, you must add pathToLogsFolder field)
+_**logIntoFile**_ - this property asked you if you want to use files _(if this param is enabled, you must add pathToLogsFolder field)_
  
 **_pathToLogsFolder_** - path to your logslocation
 
