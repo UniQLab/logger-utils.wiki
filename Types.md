@@ -12,7 +12,7 @@ By default it is use console to inform you about.
 ```javascript
 const logger = LoggerFactory.createDefault('test');
 logger.info('Hello World!'); 
-// console write 'Hello World!'
+// console writes 'Hello World!'
 ```
 
 
@@ -26,19 +26,22 @@ _Be careful when dealing with this type, since it requires to pass the file name
 ```javascript
 const logger = LoggerFactory.createRequests('test', __dirname);
 logger.debug('Hello World!'); 
-// file write 'Hello World!'
+// file writes 'Hello World!'
 ```
 
 
 #### Error logger
-This is the simplest from all kinds of data loggers.
-By default it is use console to inform you about. 
+The most advanced of all standard data loggers. 
+It is use a console and the file system to notify you of the status your information system.
+
+_Be careful when dealing with this type, since it requires to pass the file name on initialization._
 
 **Example**
 
 ```javascript
-const logger = LoggerFactory.createError('test');
-logger.info('hello world!');
+const logger = LoggerFactory.createError('test', __dirname);
+logger.info('Hello World!');
+// file and console writes 'Hello World!'
 ```
 
 ## Advanced
