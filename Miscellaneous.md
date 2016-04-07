@@ -1,4 +1,4 @@
 ### FAQ
-_Q:_ How logger organized (sort) itself stored content?
+_Q:_ How do logger organize (sort) its stored content?
 
-_A:_ It is create a new folder once in year, once in month and create new file once in a day. 
+_A:_ It creates a new folder once a year, once a month and creates a new file once a day. 
