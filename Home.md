@@ -8,7 +8,7 @@ It is designed to improve search-handling errors process.
 * Dynamic creation of directories
 * Easy to use
 
-## Simple example
+### Simple example
 ```javascript
 'use strict';
 
