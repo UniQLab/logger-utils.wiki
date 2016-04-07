@@ -20,7 +20,8 @@ _**logIntoFile**_ - this property asked you if you want to use files _(if this p
 	fileNamePrefix: 'log-',
 	fileNameExtension: '.log',
 	logIntoConsole: true,
-	logIntoFile: true
+	logIntoFile: true,
+	pathToLogsFolder: __dirname
 }
 ```
 
