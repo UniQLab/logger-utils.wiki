@@ -1,4 +1,4 @@
-To configure the logger used substance, named _'Options'_.
+Configuring logger used substance named _'Options'_.
 
 Options are of two types: _user_ and _specific_.
 
@@ -6,13 +6,13 @@ Options are of two types: _user_ and _specific_.
 
 _**fileNamePrefix**_ - file prefix
 
-_**fileNameExtension**_ - extension of files what you stored
+_**fileNameExtension**_ - file extension
 
-_**logIntoConsole**_ - this property asked you if you want to use console
+_**logIntoConsole**_ - should be true if you want to log into console
 
-_**logIntoFile**_ - this property asked you if you want to use files _(if this param is enabled, you must add pathToLogsFolder field)_
+_**logIntoFile**_ - should be true if you want to log into files _(if this param is enabled, you must add pathToLogsFolder field)_
  
-**_pathToLogsFolder_** - path to your logslocation
+**_pathToLogsFolder_** - path to your logs location
 
 #### Example
 ```javascript
