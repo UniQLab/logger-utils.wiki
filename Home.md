@@ -13,8 +13,8 @@ It is designed to improve search-handling errors process.
 'use strict';
 
 const LoggerFactory = require('logger-utils');
-
 const logger = LoggerFactory.createDefault('test');
+
 logger.info('Hello World!');
 ```
 
