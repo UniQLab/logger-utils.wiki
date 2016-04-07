@@ -44,7 +44,7 @@ logger.info('Hello World!');
 ```
 
 ## Advanced
-Imagine that the logger setup might be more accurate. Still dreaming about it? Should not ...
+Imagine that the logger setup might be more accurate. Still dreaming about it? You should not now...
 
 #### Custom logger
 It allows you to do anything you want! Carefully, it using the [options](https://github.com/sasd97/logger-utils/wiki/Options)
