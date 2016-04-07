@@ -6,8 +6,12 @@ Basically logger has almost the _same_ structure. It allows you to use _one of t
 
 #### Test ('test')
 
-
+It will shows _**all**_ messages (with any priority)
 
 #### Development ('dev')
 
+It will shows message with priority _**WARNING or higher only**_
+
 #### Production ('prod')
+
+It will shows only _**errors**_
