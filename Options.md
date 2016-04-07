@@ -23,3 +23,5 @@ _**logIntoFile**_ - this property asked you if you want to use files _(if this p
 	logIntoFile: true
 }
 ```
+
+### Specific Options
