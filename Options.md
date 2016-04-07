@@ -26,3 +26,15 @@ _**logIntoFile**_ - this property asked you if you want to use files _(if this p
 ```
 
 ### Specific Options
+
+_**env**_ - level of logging
+
+_**logType**_ - type of logger
+
+#### Example
+```javascript
+{ 
+	env: 'test',
+	logType: 'log'
+}
+```
