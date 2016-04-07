@@ -2,7 +2,7 @@ The definition of word 'levels' is difficult to give, it is easier to show you a
 
 When you are at home you can wear any clothes you want (choose your pants and jacket :shirt: - oh god, looks great!), but it's unlikely you'll go to the street or to work in shorts (use :necktie:).
 
-Basically logger has almost the _same_ structure. It allows you to use _one of the three_ level-variable:
+Basically logger has almost the _same_ structure. It allows you to use _one of the three_ level-variables:
 
 ##### Test ('test')
 
