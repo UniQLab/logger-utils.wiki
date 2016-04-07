@@ -2,7 +2,7 @@
 _**There are three basic types in Logger.**_
 
 #### Default logger
-This is the simplest from all kinds of data loggers.
+This is the simplest of all kinds of data loggers.
 By default it is use console to inform you about. 
 
 **Example**
