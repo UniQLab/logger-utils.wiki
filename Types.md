@@ -47,7 +47,7 @@ logger.info('Hello World!');
 **_Imagine that the logger setup might be more accurate. Still dreaming of it? Now you should not..._**
 
 #### Custom logger
-It allows you to do anything you want! Carefully, it uses [options](https://github.com/sasd97/logger-utils/wiki/Options)
+It allows you to do anything you want! Carefully, it uses [options](https://github.com/UndefinedLab/logger-utils/wiki/Options)
 
 **Example**
 
