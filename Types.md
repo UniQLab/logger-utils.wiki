@@ -48,3 +48,21 @@ logger.info('Hello World!');
 
 #### Custom logger
 It allows you to do anything you want! Carefully, it uses [options](https://github.com/sasd97/logger-utils/wiki/Options)
+
+**Example**
+
+```javascript
+const options = {
+	fileNamePrefix: 'custom-',
+	fileNameExtension: '.myfile',
+	logIntoConsole: true,
+	logIntoFile: true,
+	pathToLogsFolder: __dirname
+};
+const specific = {
+	env: 'test',
+	logType: 'log'
+};
+const customLogger = LoggerFactory.createCustom(options, specific);
+customLogger.error('Hello world');
+```
