@@ -28,6 +28,7 @@ _**logIntoFile**_ - should be true if you want to log into files _(if this param
 ### Specific Options
 
 _**env**_ - level of logging
+
 _**logType**_ - type of logger
 
 #### Example
